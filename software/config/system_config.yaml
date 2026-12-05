@@ -1,0 +1,50 @@
+# Central System & Tuning Configuration
+# Modify thresholds, serial ports, zones, and Cloud endpoints here.
+
+system:
+  contest: "2027 IEEE AP-S Student Design Contest (ISAC)"
+  restricted_zone_note: "Top-left partitioned room excluded (no internal Rx)."
+
+tx_sources:
+  tx1_sensing:
+    name: "Modem 1 - Sensing Illuminator"
+    channel: 1
+    bssid: "00:00:00:00:00:01"
+  tx2_communication:
+    name: "Modem 2 - Specified Comm TX"
+    channel: 11
+    bssid: "00:00:00:00:00:02"
+
+rx_nodes:
+  - id: 1
+    name: "Rx1_TopRight"
+    zone: "Ban hop nho 4 ghe & Cua phong kin"
+    serial_port: "COM3"
+    baudrate: 921600
+    motion_threshold: 0.35
+  - id: 2
+    name: "Rx2_BottomRight"
+    zone: "Ban hop lon 10 ghe & Ban don duoi"
+    serial_port: "COM4"
+    baudrate: 921600
+    motion_threshold: 0.35
+  - id: 3
+    name: "Rx3_BottomLeft"
+    zone: "Khu sofa, Bang trang & Quay cong"
+    serial_port: "COM5"
+    baudrate: 921600
+    motion_threshold: 0.35
+
+fusion:
+  # OR logic across zones + temporal persistence to prevent corner blind spots
+  rule: "OR_WITH_TEMPORAL_PERSISTENCE"
+  persistence_seconds: 2.5
+  empty_hold_seconds: 15.0
+
+cloud:
+  enabled: false
+  protocol: "mqtt"
+  broker_host: "broker.example.com"
+  broker_port: 1883
+  topic_status: "ap_s_isac/room/status"
+  topic_light_cmd: "ap_s_isac/room/light"

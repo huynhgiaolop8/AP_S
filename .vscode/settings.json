@@ -1,0 +1,15 @@
+{
+    "idf.flashType": "JTAG",
+    "idf.currentSetup": "E:\\esp\\v6.1.1\\esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.customExtraVars": {},
+    "clangd.path": "E:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=e:\\AP_S\\build"
+    ],
+    "cmake.sourceDirectory": "E:/AP_S/firmware/esp32s3_rx"
+}

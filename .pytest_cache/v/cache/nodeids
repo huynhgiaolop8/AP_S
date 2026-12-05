@@ -1,0 +1,3 @@
+[
+  "tests/test_fusion_placeholder.py::test_single_corner_rx_triggers_after_persistence"
+]
