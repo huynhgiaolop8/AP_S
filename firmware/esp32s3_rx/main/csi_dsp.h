@@ -19,13 +19,15 @@ typedef struct {
 void csi_dsp_init(void);
 
 /**
- * @brief Process one passive CSI frame during the Sensing slot.
+ * @brief Process one passive CSI frame during the Sensing slot (accumulates motion & per-state SNR).
  */
 void csi_dsp_process_sensing_frame(
     const int8_t *iq_buf,
     uint16_t len_bytes,
     bool first_word_invalid,
-    uint8_t ant_state
+    uint8_t ant_state,
+    int8_t rssi,
+    int8_t noise_floor
 );
 
 /**
@@ -34,7 +36,7 @@ void csi_dsp_process_sensing_frame(
 void csi_dsp_process_comm_frame(int8_t rssi, int8_t noise_floor);
 
 /**
- * @brief Finalize current Sensing slot, pick best antenna state and update motion_score.
+ * @brief Finalize current Sensing slot, update motion_score and adaptive best_comm_state.
  */
 void csi_dsp_finish_sensing_slot(void);
 
@@ -42,6 +44,11 @@ void csi_dsp_finish_sensing_slot(void);
  * @brief Finalize current Communication slot and compute average RSSI, SNR, and PRR.
  */
 void csi_dsp_finish_comm_slot(uint32_t slot_ms);
+
+/**
+ * @brief Return the best antenna state selected from the latest Sensing sweep (or 0 if single-antenna).
+ */
+uint8_t csi_dsp_get_best_comm_state(void);
 
 /**
  * @brief Thread-safe copy of latest Sensing + Communication metrics for RS485 reply.

@@ -1,11 +1,13 @@
 /**
  * @file main.c
- * @brief ESP32 Dual-Mode ISAC Receive-Only Firmware (1 COTS Tx, 3 Rx, Cat6 RS485 Bus).
+ * @brief ESP32-S3-WROOM-1U-N16R8 Dual-Mode ISAC Receive-Only Firmware.
  *
  * Strictly Receive-Only:
  * - Uses esp_wifi_set_promiscuous(true) + esp_wifi_set_csi(true) without esp_wifi_connect().
  * - Alternates rapidly ("Luan phien cuc nhanh") between Sensing Slot and Communication Slot.
- * - Replies only when polled by the Laptop RS485 Master to avoid bus collisions on Cat6.
+ * - Supports both initial stock single-antenna testing (RECONFIG_ANTENNA_INSTALLED = 0)
+ *   and full reconfigurable array beam sweeping + adaptive Comm state lock (= 1).
+ * - Replies only when polled by the Laptop RS485 Master over Cat6.
  */
 
 #include <string.h>
@@ -46,6 +48,7 @@ static volatile uint8_t s_current_ant_state = 0;
 
 static void antenna_gpio_init(void)
 {
+#if RECONFIG_ANTENNA_INSTALLED
     gpio_config_t io_conf = {
         .pin_bit_mask = (1ULL << ANT_CTRL_GPIO_0) |
                         (1ULL << ANT_CTRL_GPIO_1) |
@@ -56,14 +59,19 @@ static void antenna_gpio_init(void)
         .intr_type = GPIO_INTR_DISABLE,
     };
     ESP_ERROR_CHECK(gpio_config(&io_conf));
+#else
+    ESP_LOGI(TAG, "Stock U.FL single-antenna mode active (GPIO sweep disabled)");
+#endif
 }
 
 static void antenna_set_state(uint8_t state_id)
 {
     s_current_ant_state = state_id % ANT_NUM_STATES;
+#if RECONFIG_ANTENNA_INSTALLED
     gpio_set_level(ANT_CTRL_GPIO_0, (s_current_ant_state >> 0) & 0x01);
     gpio_set_level(ANT_CTRL_GPIO_1, (s_current_ant_state >> 1) & 0x01);
     gpio_set_level(ANT_CTRL_GPIO_2, (s_current_ant_state >> 2) & 0x01);
+#endif
 }
 
 static void wifi_csi_rx_cb(void *ctx, wifi_csi_info_t *info)
@@ -122,6 +130,8 @@ static void wifi_passive_csi_init(void)
     ESP_ERROR_CHECK(esp_wifi_set_storage(WIFI_STORAGE_RAM));
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_STA));
     ESP_ERROR_CHECK(esp_wifi_start());
+    ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE));
+    ESP_ERROR_CHECK(esp_wifi_set_bandwidth(WIFI_IF_STA, WIFI_BW20));
 
     // Strictly Receive-Only: promiscuous sniffing without connecting or transmitting
     wifi_promiscuous_filter_t filter = {
@@ -131,11 +141,12 @@ static void wifi_passive_csi_init(void)
     ESP_ERROR_CHECK(esp_wifi_set_promiscuous(true));
     ESP_ERROR_CHECK(esp_wifi_set_channel(WIFI_CHANNEL_MAIN, WIFI_SECOND_CHAN_NONE));
 
+    // Capture consistent LLTF subcarriers (avoids mixing HT vs Legacy buffer lengths)
     wifi_csi_config_t csi_config = {
         .lltf_en = true,
-        .htltf_en = true,
-        .stbc_htltf2_en = true,
-        .ltf_merge_en = true,
+        .htltf_en = false,
+        .stbc_htltf2_en = false,
+        .ltf_merge_en = false,
         .channel_filter_en = true,
         .manu_scale = false,
         .shift = 0,
@@ -157,7 +168,12 @@ static void csi_worker_task(void *arg)
         if (xQueueReceive(s_csi_queue, &item, portMAX_DELAY) == pdTRUE) {
             if (item.mode == ISAC_MODE_SENSING) {
                 csi_dsp_process_sensing_frame(
-                    item.buf, item.len, item.first_word_invalid, item.ant_state
+                    item.buf,
+                    item.len,
+                    item.first_word_invalid,
+                    item.ant_state,
+                    item.rssi,
+                    item.noise_floor
                 );
             } else {
                 csi_dsp_process_comm_frame(item.rssi, item.noise_floor);
@@ -172,7 +188,7 @@ static void isac_time_multiplex_task(void *arg)
     uint8_t state_idx = 0;
 
     while (1) {
-        /* --- Phase 1: Sensing Slot (Sweep horizontal beam / polarization states) --- */
+        /* --- Phase 1: Sensing Slot --- */
         s_current_mode = ISAC_MODE_SENSING;
         uint32_t elapsed_ms = 0;
         while (elapsed_ms < SENSING_SLOT_MS) {
@@ -183,9 +199,9 @@ static void isac_time_multiplex_task(void *arg)
         }
         csi_dsp_finish_sensing_slot();
 
-        /* --- Phase 2: Communication Slot (Lock beam to Tx + Null toward interferer) --- */
+        /* --- Phase 2: Communication Slot (Adaptive lock to best SNR state) --- */
         s_current_mode = ISAC_MODE_COMM;
-        antenna_set_state(COMM_LOCK_STATE);
+        antenna_set_state(csi_dsp_get_best_comm_state());
         vTaskDelay(pdMS_TO_TICKS(COMM_SLOT_MS));
         csi_dsp_finish_comm_slot(COMM_SLOT_MS);
     }
@@ -201,7 +217,7 @@ static void rs485_slave_task(void *arg)
 
 void app_main(void)
 {
-    ESP_LOGI(TAG, "Starting Dual-Mode ISAC Rx Node %d (1 Tx, Cat6 RS485)", RX_NODE_ID);
+    ESP_LOGI(TAG, "Starting Dual-Mode ISAC Rx Node %d (ESP32-S3-N16R8, Cat6 RS485)", RX_NODE_ID);
 
     s_csi_queue = xQueueCreate(32, sizeof(csi_queue_item_t));
     configASSERT(s_csi_queue != NULL);

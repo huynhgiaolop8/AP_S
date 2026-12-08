@@ -11,31 +11,45 @@ static portMUX_TYPE s_dsp_mux = portMUX_INITIALIZER_UNLOCKED;
 /* Adaptive baseline & fast EMA envelope per subcarrier per antenna state */
 static float s_baseline_amp[ANT_NUM_STATES][CSI_MAX_SUBCARRIERS];
 static float s_fast_amp[ANT_NUM_STATES][CSI_MAX_SUBCARRIERS];
+static uint16_t s_expected_pairs[ANT_NUM_STATES];
 static bool s_state_primed[ANT_NUM_STATES];
 
-/* Accumulators within the active Sensing / Communication slot */
+/* Accumulators within the active Sensing slot */
 static float s_state_energy_acc[ANT_NUM_STATES];
+static int32_t s_state_snr_acc[ANT_NUM_STATES];
 static uint32_t s_state_pkt_count[ANT_NUM_STATES];
 
+/* Accumulators within the active Communication slot */
 static int32_t s_comm_rssi_acc = 0;
 static int32_t s_comm_snr_acc = 0;
 static uint32_t s_comm_pkt_count = 0;
 
+static uint8_t s_adaptive_comm_state = 0;
 static isac_telemetry_t s_snapshot;
+
+static int32_t compute_safe_snr(int8_t rssi, int8_t noise_floor)
+{
+    int8_t safe_nf = (noise_floor < -20) ? noise_floor : -95;
+    return (int32_t)rssi - (int32_t)safe_nf;
+}
 
 void csi_dsp_init(void)
 {
     memset(s_baseline_amp, 0, sizeof(s_baseline_amp));
     memset(s_fast_amp, 0, sizeof(s_fast_amp));
+    memset(s_expected_pairs, 0, sizeof(s_expected_pairs));
     memset(s_state_primed, 0, sizeof(s_state_primed));
     memset(s_state_energy_acc, 0, sizeof(s_state_energy_acc));
+    memset(s_state_snr_acc, 0, sizeof(s_state_snr_acc));
     memset(s_state_pkt_count, 0, sizeof(s_state_pkt_count));
+
+    s_adaptive_comm_state = 0;
 
     s_snapshot.rx_id = RX_NODE_ID;
     s_snapshot.occupied = false;
     s_snapshot.motion_score = 0.0f;
     s_snapshot.best_state = 0;
-    s_snapshot.comm_state = COMM_LOCK_STATE;
+    s_snapshot.comm_state = 0;
     s_snapshot.avg_rssi = -90;
     s_snapshot.avg_snr_db = 0.0f;
     s_snapshot.prr = 0.0f;
@@ -47,7 +61,9 @@ void csi_dsp_process_sensing_frame(
     const int8_t *iq_buf,
     uint16_t len_bytes,
     bool first_word_invalid,
-    uint8_t ant_state
+    uint8_t ant_state,
+    int8_t rssi,
+    int8_t noise_floor
 )
 {
     if (!iq_buf || ant_state >= ANT_NUM_STATES) {
@@ -62,6 +78,13 @@ void csi_dsp_process_sensing_frame(
     uint16_t num_pairs = (len_bytes - offset) / 2;
     if (num_pairs > CSI_MAX_SUBCARRIERS) {
         num_pairs = CSI_MAX_SUBCARRIERS;
+    }
+
+    /* Guard against mixing Legacy vs HT frame subcarrier layouts into one baseline */
+    if (!s_state_primed[ant_state]) {
+        s_expected_pairs[ant_state] = num_pairs;
+    } else if (num_pairs != s_expected_pairs[ant_state]) {
+        return;
     }
 
     float frame_diff_acc = 0.0f;
@@ -97,6 +120,7 @@ void csi_dsp_process_sensing_frame(
         s_state_primed[ant_state] = true;
     } else if (valid_sc > 0) {
         s_state_energy_acc[ant_state] += frame_diff_acc / (float)valid_sc;
+        s_state_snr_acc[ant_state] += compute_safe_snr(rssi, noise_floor);
         s_state_pkt_count[ant_state]++;
     }
 }
@@ -104,14 +128,16 @@ void csi_dsp_process_sensing_frame(
 void csi_dsp_process_comm_frame(int8_t rssi, int8_t noise_floor)
 {
     s_comm_rssi_acc += (int32_t)rssi;
-    s_comm_snr_acc += (int32_t)(rssi - noise_floor);
+    s_comm_snr_acc += compute_safe_snr(rssi, noise_floor);
     s_comm_pkt_count++;
 }
 
 void csi_dsp_finish_sensing_slot(void)
 {
     float best_score = 0.0f;
-    uint8_t best_state = 0;
+    uint8_t best_motion_state = 0;
+    float best_snr = -1000.0f;
+    uint8_t best_snr_state = s_adaptive_comm_state;
     uint32_t total_pkts = 0;
 
     for (uint8_t st = 0; st < ANT_NUM_STATES; st++) {
@@ -121,16 +147,29 @@ void csi_dsp_finish_sensing_slot(void)
             float score = s_state_energy_acc[st] / (float)cnt;
             if (score > best_score) {
                 best_score = score;
-                best_state = st;
+                best_motion_state = st;
+            }
+            float mean_snr = (float)s_state_snr_acc[st] / (float)cnt;
+            if (mean_snr > best_snr) {
+                best_snr = mean_snr;
+                best_snr_state = st;
             }
         }
         s_state_energy_acc[st] = 0.0f;
+        s_state_snr_acc[st] = 0;
         s_state_pkt_count[st] = 0;
     }
 
+#if RECONFIG_ANTENNA_INSTALLED
+    s_adaptive_comm_state = best_snr_state;
+#else
+    (void)best_snr_state;
+    s_adaptive_comm_state = 0;
+#endif
+
     portENTER_CRITICAL(&s_dsp_mux);
     s_snapshot.motion_score = best_score;
-    s_snapshot.best_state = best_state;
+    s_snapshot.best_state = best_motion_state;
     s_snapshot.occupied = (best_score >= MOTION_SCORE_THRESHOLD);
     s_snapshot.sensing_pkts = total_pkts;
     portEXIT_CRITICAL(&s_dsp_mux);
@@ -164,8 +203,13 @@ void csi_dsp_finish_comm_slot(uint32_t slot_ms)
     s_snapshot.avg_snr_db = avg_snr;
     s_snapshot.prr = prr;
     s_snapshot.comm_pkts = pkts;
-    s_snapshot.comm_state = COMM_LOCK_STATE;
+    s_snapshot.comm_state = s_adaptive_comm_state;
     portEXIT_CRITICAL(&s_dsp_mux);
+}
+
+uint8_t csi_dsp_get_best_comm_state(void)
+{
+    return s_adaptive_comm_state;
 }
 
 void csi_dsp_get_snapshot(isac_telemetry_t *out)

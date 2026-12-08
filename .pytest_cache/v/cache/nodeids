@@ -1,3 +1,6 @@
 [
-  "tests/test_fusion_placeholder.py::test_single_corner_rx_triggers_after_persistence"
+  "tests/test_fusion_placeholder.py::test_single_corner_rx_triggers_after_persistence",
+  "tests/test_pipeline.py::test_csi_iq_hampel_bandpass_and_baseline",
+  "tests/test_pipeline.py::test_fusion_single_corner_and_comm_metrics",
+  "tests/test_pipeline.py::test_rs485_poll_and_data_checksum_validation"
 ]

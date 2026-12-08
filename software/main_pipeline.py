@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from datetime import datetime, timezone
 from pathlib import Path
 import time
 from typing import Dict
@@ -53,18 +54,20 @@ def run_pipeline(config_path: Path, simulate: bool = False, max_cycles: int = 0)
 
     last_occupied = None
     cycle = 0
+    start_mono = time.monotonic()
     poll_interval_s = float(cfg["transport"]["poll_interval_ms"]) / 1000.0
 
     try:
         with log_file.open("w", newline="", encoding="utf-8") as fp:
             writer = csv.writer(fp)
             writer.writerow([
-                "timestamp", "online_rx", "room_occupied", "active_zone_rx_id",
+                "utc_iso", "elapsed_s", "online_rx", "room_occupied", "active_zone_rx_id",
                 "max_motion_score", "best_beam_state", "comm_mean_snr_db", "comm_mean_prr",
             ])
 
             while max_cycles == 0 or cycle < max_cycles:
                 now = time.monotonic()
+                utc_iso = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
                 packets = poller.poll_all(rx_ids)
                 decision = fusion.update(packets, thresholds, now)
 
@@ -81,7 +84,8 @@ def run_pipeline(config_path: Path, simulate: bool = False, max_cycles: int = 0)
                 )
 
                 writer.writerow([
-                    round(now, 3),
+                    utc_iso,
+                    round(now - start_mono, 3),
                     decision.rx_online_count,
                     int(decision.room_occupied),
                     decision.active_zone_rx_id or 0,

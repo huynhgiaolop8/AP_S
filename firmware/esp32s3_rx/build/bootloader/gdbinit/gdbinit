@@ -1,0 +1,2 @@
+source E:/AP_S/firmware/esp32s3_rx/build/bootloader/gdbinit/symbols
+source E:/AP_S/firmware/esp32s3_rx/build/bootloader/gdbinit/connect

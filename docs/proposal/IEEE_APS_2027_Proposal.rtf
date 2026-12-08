@@ -1,0 +1,75 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0\froman\fcharset0 Times New Roman;}}
+{\colortbl;\red0\green0\blue0;\red80\green80\blue80;}
+\paperw12240\paperh15840\margl1440\margr1440\margt1440\margb1440
+\f0\fs24\sl276\slmult1
+
+{\pard\qc\b\fs28 Reconfigurable Polarization and Beam-Steering Receiving Antenna System for Wi-Fi ISAC\par}
+{\pard\qc\fs22 2027 IEEE AP-S Student Design Contest - Preliminary Proposal\par}
+{\pard\qc\cf2\fs22 Team: [University / Team Name] | Members: [Student 1, Student 2, Student 3] | Mentor: [Prof./Eng. Name, IEEE AP-S Member #XXXXXX]\par}
+\par
+
+{\pard\sb120\sa60\b\fs24 1. System Description\par}
+{\pard\sa100\qj
+This project designs a 2.4 GHz reconfigurable receiving antenna system for Integrated Sensing and Communications (ISAC) using unmodified commercial off-the-shelf (COTS) Wi-Fi transmitters. To comply with local radio regulations for the Kyoto demonstration, all student-built hardware operates strictly as a passive receiver. No RF transmission occurs through the custom antenna array.\par}
+
+{\pard\sa100\qj
+Each receiver node uses a three-element horizontal array operating in the 2.40 to 2.48 GHz ISM band. Placing the elements horizontally in the azimuth plane allows the main beam to steer across a room floor plan and place pattern nulls toward interfering sources, which a vertical stack cannot do in azimuth. Switching is handled by a low-loss SP4T RF switch (PE42440 or SKY13414-485LF) paired with PIN diodes (BAR64-02V or SMP1345-079LF) for polarization agility between horizontal and vertical states. DC-blocking capacitors (100 pF, C0G) isolate the ESP32 RF port and antenna feeds from control voltages, while 33 nH RF chokes isolate GPIO bias lines from the 2.4 GHz signal path. Initial prototypes will be fabricated on FR4 for vector network analyzer tuning, followed by final fabrication on Rogers RO4003C to reduce dielectric loss.\par}
+
+{\pard\sa100\qc\i\cf2 [Insert Figure 1: Simulated S11, azimuth beam-steering patterns, and pattern null depth from Ansys HFSS / CST Studio Suite across the 6 switch states.]\par}
+
+{\pard\sa100\qj
+Each antenna array connects via a short 50-ohm U.FL-to-SMA coaxial cable (5 to 15 cm) to an ESP32-S3-WROOM-1U-N16R8 microcontroller (16 MB Flash, 8 MB Octal PSRAM). The firmware runs on Espressif ESP-IDF in promiscuous receive-only mode (esp_wifi_set_promiscuous and esp_wifi_set_csi) at a fixed 20 MHz bandwidth (WIFI_BW20) with Wi-Fi power saving disabled and no router association. GPIOs 4, 5, and 6 drive the RF switch and PIN diode bias network, avoiding the N16R8 Octal PSRAM pins (GPIO 33-37) and native USB pins (GPIO 19-20).\par}
+
+{\pard\sa100\qj
+Because the ESP32-S3 has a single RF receive chain, each node alternates between Sensing and Communication in a fast time-multiplexed cycle. During a 900 ms Sensing slot, the node sweeps through 6 antenna states (150 ms per state), parses Legacy Long Training Field (LLTF) IQ subcarriers, and tracks human-band motion relative to an adaptive room baseline. During the subsequent 200 ms Communication slot, the node locks its GPIO state to the configuration that achieved the highest signal-to-noise ratio (SNR) for the target transmitter.\par}
+
+{\pard\sb120\sa60\b\fs24 2. Demonstration Setup and Signal Processing\par}
+{\pard\sa100\qj
+The testbed models a multi-table meeting room with one unmodified COTS Wi-Fi router placed near the center on Channel 1 as the primary illuminator and data source. Three ESP32-S3 receiver nodes are positioned at three corners of the main room (top-right, bottom-right, and bottom-left) to cover distinct Fresnel zones around the seating areas without placing sensors inside an adjacent restricted room. When demonstrating interference suppression in Communication mode, a second unmodified COTS transmitter (a mobile hotspot or secondary router) is placed at an angular offset on the same channel.\par}
+
+{\pard\sa100\qc\i\cf2 [Insert Figure 2: Floor plan of the 1-Tx, 3-Rx room deployment showing coverage zones and Cat6 RS485 wiring.]\par}
+
+{\pard\sa100\qj
+To avoid wireless self-interference and comply with receive-only rules, the three receiver nodes do not transmit data over Wi-Fi. Instead, they share a wired half-duplex RS485 bus over a single twisted pair inside a Cat6 cable (115200 bps) wired to a USB-to-RS485 adapter on a team-owned host laptop. The laptop acts as the RS485 master, polling each node sequentially (@POLL,1 to @POLL,3) and verifying an 8-bit XOR checksum on every $DATA reply frame.\par}
+
+{\pard\sa100\qj
+Measurements and post-processing are divided across two domains. On the RF hardware side, we measure return loss (S11) on a VNA and 2D azimuth radiation patterns in an anechoic chamber to verify main-beam gain, polarization isolation, and pattern null depth across all six switch states. On the ISAC backend side, each ESP32-S3 computes subcarrier amplitudes, filters out edge guard subcarriers, and outputs a compact motion score, best antenna state, average RSSI, SNR (rssi minus noise floor), and Packet Reception Ratio (PRR). The Python host pipeline applies Hampel outlier removal and a 0.2 to 5 Hz Butterworth bandpass filter for offline analysis, and fuses the three corners using an OR rule with a 2.5-second temporal persistence window and 15-second empty-hold hysteresis so single-corner occupants are not missed. A separate network interface on the laptop can optionally forward room occupancy states to a smart lighting controller.\par}
+
+{\pard\sb120\sa60\b\fs24 3. Bill of Materials (BOM)\par}
+{\pard\sa80\qj
+The table below lists estimated component costs in USD for three active receiver nodes, one spare node, antenna PCBs, and COTS transmitters. Team-owned laptops used for host logging and real-time visualization, as well as university VNA and chamber facilities, are excluded from the \$1,500 hardware budget.\par}
+
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4500
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx7400
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9200
+{\pard\intbl\b\fs20 Item / Part Description\cell\qc Qty\cell\qc Unit Est. (USD)\cell\qc Total (USD)\cell\row}
+
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4500
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx7400
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9200
+{\pard\intbl\fs20 ESP32-S3-WROOM-1U-N16R8 DevKit (U.FL port, 3 active + 1 spare)\cell\qc 4\cell\qr \$12.00\cell\qr \$48.00\cell\row}
+{\pard\intbl\fs20 SP4T RF Switch IC (PE42440 or SKY13414-485LF)\cell\qc 12\cell\qr \$3.50\cell\qr \$42.00\cell\row}
+{\pard\intbl\fs20 RF PIN Diodes (BAR64-02V or SMP1345-079LF)\cell\qc 40\cell\qr \$0.80\cell\qr \$32.00\cell\row}
+{\pard\intbl\fs20 Bias-tee passive kit (RF chokes, C0G DC-block caps, resistors)\cell\qc 1 lot\cell\qr \$35.00\cell\qr \$35.00\cell\row}
+{\pard\intbl\fs20 50-ohm SMA edge-launch connectors and U.FL-to-SMA coax cables\cell\qc 12\cell\qr \$4.50\cell\qr \$54.00\cell\row}
+{\pard\intbl\fs20 Power supplies / Li-ion 18650 packs and USB-C cables\cell\qc 4\cell\qr \$12.00\cell\qr \$48.00\cell\row}
+{\pard\intbl\fs20 UART-to-RS485 modules, USB-to-RS485 adapter, and Cat6 cable\cell\qc 1 lot\cell\qr \$40.00\cell\qr \$40.00\cell\row}
+{\pard\intbl\fs20 Antenna PCB fabrication - Batch 1 (FR4 prototype)\cell\qc 1 lot\cell\qr \$60.00\cell\qr \$60.00\cell\row}
+{\pard\intbl\fs20 Antenna PCB fabrication - Batch 2 (Rogers RO4003C, 4-6 boards)\cell\qc 1 lot\cell\qr \$280.00\cell\qr \$280.00\cell\row}
+{\pard\intbl\fs20 Non-metallic antenna mounts (3D-printed PLA / acrylic, nylon screws)\cell\qc 1 lot\cell\qr \$45.00\cell\qr \$45.00\cell\row}
+{\pard\intbl\fs20 Unmodified COTS Wi-Fi Router (primary Tx + optional interferer)\cell\qc 2\cell\qr \$45.00\cell\qr \$90.00\cell\row}
+{\pard\intbl\fs20 Smart room demo load (Wi-Fi smart bulbs / plugs)\cell\qc 2\cell\qr \$15.00\cell\qr \$30.00\cell\row}
+{\pard\intbl\fs20 RF test accessories (50-ohm SMA load, fixed 10/20 dB attenuators)\cell\qc 1 lot\cell\qr \$80.00\cell\qr \$80.00\cell\row}
+{\pard\intbl\fs20 International component shipping and contingency (~15%)\cell\qc 1 lot\cell\qr \$150.00\cell\qr \$150.00\cell\row}
+{\pard\intbl\b\fs20 Total Estimated System Cost (Contest Limit: \$1,500.00)\cell\qc -\cell\qr -\cell\qr\b \$1,034.00\cell\row}
+\pard\par
+
+{\pard\sb120\sa60\b\fs24 4. Mentor Support Letter\par}
+{\pard\sa100\qj
+A signed letter from our professional mentor ([Mentor Name], IEEE AP-S Member) is attached confirming supervision of the project and verifying that the student team members are primarily responsible for designing, fabricating, programming, and testing the system.\par}
+}
