@@ -1,0 +1,7 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+-mdisable-hardware-atomics
+"-specs=E:/AP_S/firmware/esp32s3_rx/build/specs/picolibc.specs"
+-D__PICOLIBC_ERRNO_FUNCTION=__errno

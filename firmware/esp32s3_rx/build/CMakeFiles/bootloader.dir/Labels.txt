@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/AP_S/firmware/esp32s3_rx/build/CMakeFiles/bootloader
+E:/AP_S/firmware/esp32s3_rx/build/CMakeFiles/bootloader.rule
+E:/AP_S/firmware/esp32s3_rx/build/CMakeFiles/bootloader-complete.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/AP_S/firmware/esp32s3_rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

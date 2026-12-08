@@ -1,12 +1,23 @@
-# Target & CSI Configuration Defaults for ESP32-S3
+# Target & Hardware Configuration for ESP32-S3-WROOM-1U-N16R8
+# Note: Delete existing 'sdkconfig' and 'build/' before rebuilding after edits.
 CONFIG_IDF_TARGET="esp32s3"
+
+# Flash: 16 MB Quad SPI (N16)
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+
+# PSRAM: 8 MB Octal SPI (R8) -> Reserves GPIO 33-37 internally
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
 
 # Enable Wi-Fi Channel State Information (CSI)
 CONFIG_ESP_WIFI_CSI_ENABLED=y
 
-# FreeRTOS & Performance Tuning
+# FreeRTOS & CPU Tuning
 CONFIG_FREERTOS_HZ=1000
 CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
 
-# USB / UART Console for High-Speed Telemetry to Gateway
-CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+# Console Debug (RS485 data runs independently on UART2)
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200

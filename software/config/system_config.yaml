@@ -1,42 +1,47 @@
-# Central System & Tuning Configuration
-# Modify thresholds, serial ports, zones, and Cloud endpoints here.
+# Central System & Tuning Configuration (1 COTS Tx + 3 Rx over Cat6 RS485)
+# Modify thresholds, RS485 serial port, zones, and Cloud endpoints here.
 
 system:
   contest: "2027 IEEE AP-S Student Design Contest (ISAC)"
+  mode: "fast_time_multiplexing"   # Sensing slot + Communication slot on single COTS Tx
   restricted_zone_note: "Top-left partitioned room excluded (no internal Rx)."
 
 tx_sources:
-  tx1_sensing:
-    name: "Modem 1 - Sensing Illuminator"
+  tx_main:
+    name: "Primary COTS Wi-Fi Router (Sensing + Comm)"
     channel: 1
     bssid: "00:00:00:00:00:01"
-  tx2_communication:
-    name: "Modem 2 - Specified Comm TX"
-    channel: 11
+  tx_interferer_optional:
+    enabled: false
+    name: "Optional Ambient Interferer (for Pattern Nulling test)"
+    channel: 1
     bssid: "00:00:00:00:00:02"
+
+transport:
+  # 'rs485_poll': 3 Rx chained on 1 Cat6 twisted pair -> single USB-to-RS485 COM port
+  # 'simulate': synthetic test stream without hardware
+  type: "rs485_poll"
+  serial_port: "COM3"
+  baudrate: 115200
+  poll_interval_ms: 100
+  reply_timeout_ms: 120
 
 rx_nodes:
   - id: 1
     name: "Rx1_TopRight"
     zone: "Ban hop nho 4 ghe & Cua phong kin"
-    serial_port: "COM3"
-    baudrate: 921600
     motion_threshold: 0.35
   - id: 2
     name: "Rx2_BottomRight"
     zone: "Ban hop lon 10 ghe & Ban don duoi"
-    serial_port: "COM4"
-    baudrate: 921600
     motion_threshold: 0.35
   - id: 3
     name: "Rx3_BottomLeft"
     zone: "Khu sofa, Bang trang & Quay cong"
-    serial_port: "COM5"
-    baudrate: 921600
     motion_threshold: 0.35
 
 fusion:
-  # OR logic across zones + temporal persistence to prevent corner blind spots
+  # OR logic across zones + temporal persistence + empty-hold hysteresis
   rule: "OR_WITH_TEMPORAL_PERSISTENCE"
   persistence_seconds: 2.5
   empty_hold_seconds: 15.0

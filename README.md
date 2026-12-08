@@ -1,79 +1,63 @@
 # 2027 IEEE AP-S Student Design Contest — ISAC Reconfigurable Receiving Antenna System
 
-Dự án xây dựng hệ thống **ăng-ten thu tái cấu hình băng 2.4 GHz tích hợp Cảm biến và Truyền thông (ISAC)** sử dụng sóng Wi-Fi thương mại (**COTS**) trên nền tảng **ESP32-S3** phục vụ cuộc thi **18th IEEE AP-S Student Design Contest (2027)**.
+Dự án xây dựng hệ thống **ăng-ten thu tái cấu hình băng 2.4 GHz tích hợp Cảm biến và Truyền thông (ISAC)** sử dụng **1 Router Wi-Fi COTS (Tx)** và **3 Node thu ESP32 (Rx)** nối qua **Bus RS485 trên cáp mạng Cat6** phục vụ cuộc thi **18th IEEE AP-S Student Design Contest (2027)**.
 
 ---
 
 ## Tài liệu cốt lõi của Dự án
-* [**ARCHITECTURE.md**](ARCHITECTURE.md): Kiến trúc hệ thống (2 COTS Wi-Fi Modems + 3 Rx Nodes ESP32-S3), nguyên lý *Strictly Receive-Only*, cơ chế *Sensing* / *Pattern Nulling* và xử lý tín hiệu 2 tầng.
+* [**ARCHITECTURE.md**](ARCHITECTURE.md): Kiến trúc **1 COTS Tx + 3 Rx**, cơ chế luân phiên cực nhanh (*Fast Time-Multiplexing*), nguyên lý *Strictly Receive-Only*, giao thức RS485 Master-Slave Polling trên cáp Cat6 và thuật toán hợp nhất dữ liệu.
 * [**PLAN.md**](PLAN.md): Lộ trình triển khai từng bước bám sát các mốc thời gian của cuộc thi (31/12/2026 $\rightarrow$ 06/2027 tại Kyoto).
 * [**BOM.md**](BOM.md): Bảng dự toán vật tư linh kiện ước tính trong hạn mức \$1,500 của ban tổ chức.
 
 ---
 
-## Cấu trúc Thư mục (Phân tách phần cứng, firmware, backend & tinh chỉnh)
+## Cấu trúc Thư mục
 
 ```text
 AP_S/
-├── ARCHITECTURE.md                 # Kiến trúc tổng thể & luồng xử lý
+├── ARCHITECTURE.md                 # Kiến trúc 1 Tx + 3 Rx + RS485 Cat6
 ├── PLAN.md                         # Kế hoạch thực hiện từng giai đoạn
 ├── BOM.md                          # Dự toán vật tư & linh kiện RF
-├── .gitignore
-├── docs/
-│   └── proposal/                   # Bản thảo PDF 4 trang nộp vòng sơ khảo (31/12/2026)
-├── hardware/
-│   ├── antenna_sim/                # File mô phỏng HFSS / CST mảng 3 phần tử 2.4 GHz
-│   ├── pcb_kicad/                  # Schematic & Layout KiCad (ăng-ten + bias-tee)
-│   └── measurements/               # Kết quả đo VNA (S11) & Anechoic Chamber
+├── pyproject.toml                  # Cấu hình pytest (pythonpath = ["."])
 ├── firmware/
-│   ├── components/                 # Nơi clone espressif/esp-csi & driver dùng chung
-│   └── esp32s3_rx/                 # Project ESP-IDF cho 3 node ESP32-S3
-│       ├── CMakeLists.txt
+│   ├── components/                 # Nơi clone espressif/esp-csi
+│   └── esp32s3_rx/                 # Project ESP-IDF cho 3 node ESP32 (S3 hoặc WROOM-32U)
 │       ├── idf_component.yml       # Khai báo phụ thuộc espressif/esp-dsp
-│       ├── sdkconfig.defaults      # Bật CSI mặc định cho target esp32s3
+│       ├── sdkconfig.defaults      # Bật sẵn Wi-Fi CSI
 │       └── main/
-│           ├── app_config.h        # [TINH CHỈNH] Chân GPIO, MAC Tx1/Tx2, kênh, ngưỡng
-│           └── main.c              # Skeleton thu CSI thụ động + điều khiển ăng-ten
+│           ├── app_config.h        # [TINH CHỈNH] RX_NODE_ID, GPIO ăng-ten, UART2 RS485, ngưỡng
+│           ├── csi_dsp.c / .h      # Edge DSP: tính biên độ CSI, lọc thích nghi, đo SNR/PRR
+│           ├── rs485_bus.c / .h    # RS485 Half-Duplex Slave + XOR Checksum
+│           └── main.c              # Thu CSI thụ động & vòng lặp Luân phiên cực nhanh
 ├── software/
-│   ├── requirements.txt            # Thư viện Python (numpy, scipy, streamlit, paho-mqtt...)
+│   ├── requirements.txt            # Thư viện xử lý dữ liệu (numpy, scipy, pyserial, paho-mqtt...)
 │   ├── config/
-│   │   └── system_config.yaml      # [TINH CHỈNH] Cổng COM 3 Rx, vùng, persistence, Cloud
-│   ├── gateway/                    # Đọc Serial 3 Rx & Hợp nhất (OR + Persistence)
-│   ├── sensing/                    # Tiền xử lý CSI & hiệu chuẩn nền
-│   ├── cloud/                      # Đẩy trạng thái gọn lên Cloud & điều khiển đèn
-│   └── dashboard/                  # Giao diện trực quan Streamlit cho Demo
-├── data/
-│   ├── baseline/                   # Dữ liệu mẫu phòng trống
-│   └── experiments/                # Dữ liệu đo kiểm thực nghiệm
-└── tests/                          # Unit tests cho thuật toán hợp nhất & parser
+│   │   └── system_config.yaml      # [TINH CHỈNH] Cổng COM RS485, ngưỡng vùng, persistence, Cloud
+│   ├── main_pipeline.py            # Trình chạy xử lý dữ liệu trung tâm (Headless CLI)
+│   ├── gateway/
+│   │   ├── rs485_protocol.py       # Đóng gói lệnh @POLL & kiểm tra checksum $DATA
+│   │   ├── rx_reader.py            # RS485MasterPoller (hỏi lần lượt Rx1..Rx3) + SimulatedRxPoller
+│   │   └── fusion_engine.py        # Hợp nhất OR + Temporal Persistence + Hysteresis + SNR/PRR
+│   ├── sensing/
+│   │   └── csi_processor.py        # Parse IQ ESP32, Hampel, Bandpass 0.2-5 Hz & BaselineCalibrator
+│   └── cloud/
+│       └── cloud_client.py         # Đẩy trạng thái gọn lên Cloud qua kết nối riêng của Laptop
+└── tests/                          # Unit tests cho RS485 protocol, CSI DSP & Fusion
 ```
 
 ---
 
-## Cài đặt môi trường phát triển nhanh
+## Chạy thử nghiệm nhanh (Không cần phần cứng & Không giao diện đồ họa)
 
-### 1. Firmware (VS Code + Espressif ESP-IDF Extension)
-1. Cài **VS Code** và Extension **ESP-IDF** (khuyên dùng v5.1 trở lên).
-2. Clone thư viện CSI chính chủ của Espressif vào `firmware/components/`:
-   ```powershell
-   cd E:\AP_S\firmware\components
-   git clone https://github.com/espressif/esp-csi.git
-   ```
-3. Mở thư mục `E:\AP_S\firmware\esp32s3_rx` bằng VS Code, chọn target `esp32s3`, chỉnh tham số tại `main/app_config.h` rồi build & flash.
-
-### 2. Software Gateway & Dashboard (Python)
 ```powershell
 cd E:\AP_S
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
 pip install -r software\requirements.txt
 pytest
+python -m software.main_pipeline --simulate --cycles 20
 ```
 
-### 3. Khởi tạo Git (Nếu chưa khởi tạo repo tại `E:\AP_S`)
+Khi kết nối thật 3 Rx qua cáp Cat6 vào đầu chuyển **USB-to-RS485**, sửa đúng cổng `serial_port` (ví dụ `COM3`) trong [`software/config/system_config.yaml`](software/config/system_config.yaml) rồi chạy:
+
 ```powershell
-cd E:\AP_S
-git init
-git add .
-git commit -m "Initialize 2027 IEEE AP-S ISAC project structure"
+python -m software.main_pipeline
 ```

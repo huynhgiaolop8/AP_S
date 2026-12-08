@@ -9,7 +9,7 @@
 
 | STT | Hạng mục & Linh kiện gợi ý | Quy cách kỹ thuật chính | SL | Đơn giá ước tính (USD) | Thành tiền (USD) | Ghi chú |
 | :-: | :--- | :--- | :-: | :-: | :-: | :--- |
-| 1 | **Vi điều khiển ESP32-S3** (VD: `ESP32-S3-DevKitC-1` bản `WROOM-1U` có đầu nối ăng-ten ngoài U.FL) | Dual-core 240 MHz, hỗ trợ `esp-csi`, `esp-dsp`, có cổng U.FL nối ăng-ten rời | 4 | \$12.00 | \$48.00 | 3 nút chính + 1 dự phòng |
+| 1 | **Vi điều khiển ESP32-S3** (`ESP32-S3-WROOM-1U-N16R8` có đầu nối ăng-ten ngoài U.FL) | Dual-core 240 MHz, 16 MB Flash + 8 MB Octal PSRAM, hỗ trợ `esp-csi`, có cổng U.FL | 4 | \$12.00 | \$48.00 | 3 nút chính + 1 dự phòng |
 | 2 | **IC Chuyển mạch RF (RF Switch SP4T)** (VD: `PE42440` hoặc `SKY13414-485LF`) | 0.1–3.0/3.8 GHz, suy hao chèn ~0.5 dB @ 2.4 GHz, điều khiển CMOS tiêu thụ dòng thấp | 12 | \$3.50 | \$42.00 | Chuyển chọn phần tử/góc búp |
 | 3 | **PIN Diode RF** (VD: `BAR64-02V` hoặc `SMP1345-079LF`) | Điện trở thuận thấp (~1.5–2.1 $\Omega$), điện dung tắt thấp (~0.15 pF) ở 2.4 GHz | 40 | \$0.80 | \$32.00 | Tái cấu hình phân cực / phần tử ký sinh |
 | 4 | **Linh kiện thụ động Bias-Tee & Nguồn** | Cuộn cảm chặn RF (22–47 nH), tụ chặn DC (10–100 pF), điện trở 0402/0603 | 1 lot | \$35.00 | \$35.00 | Tách đường DC điều khiển và RF |
