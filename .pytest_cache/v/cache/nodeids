@@ -1,4 +1,9 @@
 [
+  "tests/test_csi_monitor.py::test_bssid_validation",
+  "tests/test_csi_monitor.py::test_invalid_hardware_word_preserves_bin_positions",
+  "tests/test_csi_monitor.py::test_line_reader_recovers_at_newline",
+  "tests/test_csi_monitor.py::test_tk_capture_switch_and_disconnect",
+  "tests/test_csi_monitor.py::test_usb_hotplug_four_receivers",
   "tests/test_fusion_placeholder.py::test_single_corner_rx_triggers_after_persistence",
   "tests/test_pipeline.py::test_csi_iq_hampel_bandpass_and_baseline",
   "tests/test_pipeline.py::test_fusion_single_corner_and_comm_metrics",

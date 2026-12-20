@@ -16,8 +16,10 @@ static bool s_state_primed[ANT_NUM_STATES];
 
 /* Accumulators within the active Sensing slot */
 static float s_state_energy_acc[ANT_NUM_STATES];
+static int32_t s_state_rssi_acc[ANT_NUM_STATES];
 static int32_t s_state_snr_acc[ANT_NUM_STATES];
 static uint32_t s_state_pkt_count[ANT_NUM_STATES];
+static uint8_t s_latest_src_mac[6];
 
 /* Accumulators within the active Communication slot */
 static int32_t s_comm_rssi_acc = 0;
@@ -40,21 +42,16 @@ void csi_dsp_init(void)
     memset(s_expected_pairs, 0, sizeof(s_expected_pairs));
     memset(s_state_primed, 0, sizeof(s_state_primed));
     memset(s_state_energy_acc, 0, sizeof(s_state_energy_acc));
+    memset(s_state_rssi_acc, 0, sizeof(s_state_rssi_acc));
     memset(s_state_snr_acc, 0, sizeof(s_state_snr_acc));
     memset(s_state_pkt_count, 0, sizeof(s_state_pkt_count));
+    memset(s_latest_src_mac, 0, sizeof(s_latest_src_mac));
 
     s_adaptive_comm_state = 0;
 
+    memset(&s_snapshot, 0, sizeof(s_snapshot));
     s_snapshot.rx_id = RX_NODE_ID;
-    s_snapshot.occupied = false;
-    s_snapshot.motion_score = 0.0f;
-    s_snapshot.best_state = 0;
-    s_snapshot.comm_state = 0;
     s_snapshot.avg_rssi = -90;
-    s_snapshot.avg_snr_db = 0.0f;
-    s_snapshot.prr = 0.0f;
-    s_snapshot.sensing_pkts = 0;
-    s_snapshot.comm_pkts = 0;
 }
 
 void csi_dsp_process_sensing_frame(
@@ -63,11 +60,16 @@ void csi_dsp_process_sensing_frame(
     bool first_word_invalid,
     uint8_t ant_state,
     int8_t rssi,
-    int8_t noise_floor
+    int8_t noise_floor,
+    const uint8_t src_mac[6]
 )
 {
     if (!iq_buf || ant_state >= ANT_NUM_STATES) {
         return;
+    }
+
+    if (src_mac) {
+        memcpy(s_latest_src_mac, src_mac, 6);
     }
 
     uint16_t offset = first_word_invalid ? 4 : 0;
@@ -120,6 +122,7 @@ void csi_dsp_process_sensing_frame(
         s_state_primed[ant_state] = true;
     } else if (valid_sc > 0) {
         s_state_energy_acc[ant_state] += frame_diff_acc / (float)valid_sc;
+        s_state_rssi_acc[ant_state] += (int32_t)rssi;
         s_state_snr_acc[ant_state] += compute_safe_snr(rssi, noise_floor);
         s_state_pkt_count[ant_state]++;
     }
@@ -139,10 +142,12 @@ void csi_dsp_finish_sensing_slot(void)
     float best_snr = -1000.0f;
     uint8_t best_snr_state = s_adaptive_comm_state;
     uint32_t total_pkts = 0;
+    int32_t total_rssi = 0;
 
     for (uint8_t st = 0; st < ANT_NUM_STATES; st++) {
         uint32_t cnt = s_state_pkt_count[st];
         total_pkts += cnt;
+        total_rssi += s_state_rssi_acc[st];
         if (cnt > 0) {
             float score = s_state_energy_acc[st] / (float)cnt;
             if (score > best_score) {
@@ -156,6 +161,7 @@ void csi_dsp_finish_sensing_slot(void)
             }
         }
         s_state_energy_acc[st] = 0.0f;
+        s_state_rssi_acc[st] = 0;
         s_state_snr_acc[st] = 0;
         s_state_pkt_count[st] = 0;
     }
@@ -172,12 +178,16 @@ void csi_dsp_finish_sensing_slot(void)
     s_snapshot.best_state = best_motion_state;
     s_snapshot.occupied = (best_score >= MOTION_SCORE_THRESHOLD);
     s_snapshot.sensing_pkts = total_pkts;
+    if (total_pkts > 0) {
+        s_snapshot.avg_rssi = (int8_t)lroundf((float)total_rssi / (float)total_pkts);
+    }
+    memcpy(s_snapshot.last_mac, s_latest_src_mac, 6);
     portEXIT_CRITICAL(&s_dsp_mux);
 }
 
 void csi_dsp_finish_comm_slot(uint32_t slot_ms)
 {
-    float avg_rssi = -90.0f;
+    float avg_rssi = s_snapshot.avg_rssi;
     float avg_snr = 0.0f;
     float prr = 0.0f;
 
@@ -199,7 +209,9 @@ void csi_dsp_finish_comm_slot(uint32_t slot_ms)
     s_comm_pkt_count = 0;
 
     portENTER_CRITICAL(&s_dsp_mux);
-    s_snapshot.avg_rssi = (int8_t)lroundf(avg_rssi);
+    if (pkts > 0) {
+        s_snapshot.avg_rssi = (int8_t)lroundf(avg_rssi);
+    }
     s_snapshot.avg_snr_db = avg_snr;
     s_snapshot.prr = prr;
     s_snapshot.comm_pkts = pkts;

@@ -8,7 +8,7 @@ from scipy import signal
 def parse_esp32_csi_iq(raw_iq: np.ndarray, first_word_invalid: bool = False) -> np.ndarray:
     """Convert ESP32 interleaved int8 (imag, real) array into complex subcarrier vector."""
     arr = np.asarray(raw_iq, dtype=np.float32)
-    if first_word_invalid and arr.size > 4:
+    if first_word_invalid:
         arr = arr[4:]
     even_len = (arr.size // 2) * 2
     if even_len == 0:

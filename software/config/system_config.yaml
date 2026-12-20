@@ -1,10 +1,9 @@
-# Central System & Tuning Configuration (1 COTS Tx + 3 Rx over Cat6 RS485)
+# Central System & Tuning Configuration (1 COTS Tx + 4 Rx over Cat6 RS485)
 # Modify thresholds, RS485 serial port, zones, and Cloud endpoints here.
 
 system:
   contest: "2027 IEEE AP-S Student Design Contest (ISAC)"
   mode: "fast_time_multiplexing"   # Sensing slot + Communication slot on single COTS Tx
-  restricted_zone_note: "Top-left partitioned room excluded (no internal Rx)."
 
 tx_sources:
   tx_main:
@@ -18,7 +17,7 @@ tx_sources:
     bssid: "00:00:00:00:00:02"
 
 transport:
-  # 'rs485_poll': 3 Rx chained on 1 Cat6 twisted pair -> single USB-to-RS485 COM port
+  # 'rs485_poll': 4 Rx chained on 1 Cat6 twisted pair -> single USB-to-RS485 COM port
   # 'simulate': synthetic test stream without hardware
   type: "rs485_poll"
   serial_port: "COM3"
@@ -29,19 +28,23 @@ transport:
 rx_nodes:
   - id: 1
     name: "Rx1_TopRight"
-    zone: "Ban hop nho 4 ghe & Cua phong kin"
+    zone: "Goc tren phai (Ban hop nho 4 ghe)"
     motion_threshold: 0.35
   - id: 2
     name: "Rx2_BottomRight"
-    zone: "Ban hop lon 10 ghe & Ban don duoi"
+    zone: "Goc duoi phai (Ban hop lon 10 ghe)"
     motion_threshold: 0.35
   - id: 3
     name: "Rx3_BottomLeft"
-    zone: "Khu sofa, Bang trang & Quay cong"
+    zone: "Goc duoi trai (Khu sofa & Quay cong)"
+    motion_threshold: 0.35
+  - id: 4
+    name: "Rx4_TopLeft"
+    zone: "Goc tren trai"
     motion_threshold: 0.35
 
 fusion:
-  # OR logic across zones + temporal persistence + empty-hold hysteresis
+  # OR logic across 4 corner zones + temporal persistence + empty-hold hysteresis
   rule: "OR_WITH_TEMPORAL_PERSISTENCE"
   persistence_seconds: 2.5
   empty_hold_seconds: 15.0

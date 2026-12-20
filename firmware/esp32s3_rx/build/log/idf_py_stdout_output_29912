@@ -1,0 +1,56 @@
+Command: ninja flash
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\AP_S\firmware\esp32s3_rx\build && E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe E:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/AP_S/firmware/esp32s3_rx/build/partition_table/partition-table.bin E:/AP_S/firmware/esp32s3_rx/build/esp32s3_isac_rx.bin"
+esp32s3_isac_rx.bin binary size 0xc3660 bytes. Smallest app partition is 0x100000 bytes. 0x3c9a0 bytes (24%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\AP_S\firmware\esp32s3_rx\build\bootloader && E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe E:/esp/v6.1.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/AP_S/firmware/esp32s3_rx/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5650 bytes. 0x29b0 bytes (33%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] Running utility command for flash
+esptool --chip esp32s3 -p COM18 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 80m --flash-size 16MB 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 esp32s3_isac_rx.bin --skip-flashed
+esptool v5.7.0
+Serial port COM18:
+Connecting....
+Connected to ESP32-S3 on COM18:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                cc:68:c7:83:aa:f8
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00000000...
+SHA digest in image updated.
+Comparing flash contents against new data...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Compressed 22096 bytes to 14249...
+Writing at 0x00005650 ------------------------------ 100.0% 13.92kB/13.92kB [0s] 
+Wrote 22096 bytes (14249 compressed) at 0x00000000 in 0.4 seconds (437.8 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+Comparing flash contents against new data...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 103...
+Writing at 0x00008c00 ------------------------------ 100.0% 103B/103B [0s] 
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (1987.3 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'esp32s3_isac_rx.bin' at 0x00010000...
+Comparing flash contents against new data...
+Flash will be erased from 0x00010000 to 0x000d3fff...
+Compressed 800352 bytes to 520602...
+Writing at 0x0001c9a2  -----------------------------   3.1% 16.00kB/508.40kB [0s] Writing at 0x00024a10 - ----------------------------   6.3% 32.00kB/508.40kB [0s] Writing at 0x0002f64c -- ---------------------------   9.4% 48.00kB/508.40kB [1s] Writing at 0x00035602 --- --------------------------  12.6% 64.00kB/508.40kB [1s] Writing at 0x0003bb65 ---- -------------------------  15.7% 80.00kB/508.40kB [1s] Writing at 0x00041b29 ----- ------------------------  18.9% 96.00kB/508.40kB [2s] Writing at 0x00047cfd ------ -----------------------  22.0% 112.00kB/508.40kB [2s] Writing at 0x0004d37c ------- ----------------------  25.2% 128.00kB/508.40kB [3s] Writing at 0x0005292d -------- ---------------------  28.3% 144.00kB/508.40kB [3s] Writing at 0x0005808e --------- --------------------  31.5% 160.00kB/508.40kB [3s] Writing at 0x0005d5a0 ---------- -------------------  34.6% 176.00kB/508.40kB [4s] Writing at 0x00062d97 ----------- ------------------  37.8% 192.00kB/508.40kB [4s] Writing at 0x000685f7 ------------ -----------------  40.9% 208.00kB/508.40kB [5s] Writing at 0x0006d9d3 ------------- ----------------  44.1% 224.00kB/508.40kB [5s] Writing at 0x00072cf5 -------------- ---------------  47.2% 240.00kB/508.40kB [5s] Writing at 0x00077ea5 --------------- --------------  50.4% 256.00kB/508.40kB [6s] Writing at 0x0007d204 ---------------- -------------  53.5% 272.00kB/508.40kB [6s] Writing at 0x0008291c ---------------- -------------  56.6% 288.00kB/508.40kB [7s] Writing at 0x000887a5 ----------------- ------------  59.8% 304.00kB/508.40kB [7s] Writing at 0x0008e07b ------------------ -----------  62.9% 320.00kB/508.40kB [7s] Writing at 0x00093bde ------------------- ----------  66.1% 336.00kB/508.40kB [8s] Writing at 0x000997ea -------------------- ---------  69.2% 352.00kB/508.40kB [8s] Writing at 0x0009f2b4 --------------------- --------  72.4% 368.00kB/508.40kB [8s] Writing at 0x000a4ec8 ---------------------- -------  75.5% 384.00kB/508.40kB [9s] Writing at 0x000aabd2 ----------------------- ------  78.7% 400.00kB/508.40kB [9s] Writing at 0x000b01e9 ------------------------ -----  81.8% 416.00kB/508.40kB [10s] Writing at 0x000b60bf ------------------------- ----  85.0% 432.00kB/508.40kB [10s] Writing at 0x000bcdb8 -------------------------- ---  88.1% 448.00kB/508.40kB [10s] Writing at 0x000c2ee1 --------------------------- --  91.3% 464.00kB/508.40kB [11s] Writing at 0x000c973e ---------------------------- -  94.4% 480.00kB/508.40kB [11s] Writing at 0x000cebc5 -----------------------------   97.6% 496.00kB/508.40kB [12s] Writing at 0x000d3660 ------------------------------ 100.0% 508.40kB/508.40kB [12s] 
+Wrote 800352 bytes (520602 compressed) at 0x00010000 in 12.5 seconds (512.7 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

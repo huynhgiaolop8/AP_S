@@ -75,7 +75,7 @@ def test_csi_iq_hampel_bandpass_and_baseline() -> None:
 
 def test_fusion_single_corner_and_comm_metrics() -> None:
     engine = MultiRxFusionEngine(persistence_seconds=2.0, empty_hold_seconds=5.0)
-    thresholds = {1: 0.35, 2: 0.35, 3: 0.35}
+    thresholds = {1: 0.35, 2: 0.35, 3: 0.35, 4: 0.35}
 
     def make_pkt(rx_id: int, score: float, snr: float, prr: float) -> RxTelemetry:
         return RxTelemetry(
@@ -92,22 +92,28 @@ def test_fusion_single_corner_and_comm_metrics() -> None:
 
     # Spike at t=0s should wait for persistence
     d0 = engine.update(
-        {1: make_pkt(1, 0.70, 20.0, 0.90), 2: make_pkt(2, 0.10, 26.0, 0.98)},
+        {4: make_pkt(4, 0.70, 20.0, 0.90), 2: make_pkt(2, 0.10, 26.0, 0.98)},
         thresholds,
         timestamp_s=0.0,
     )
     assert not d0.room_occupied
 
-    # Confirmed at t=2.1s even though only Rx1 sees the corner person
+    # Confirmed at t=2.1s even though only Rx4 (4th corner) sees the corner person
     d1 = engine.update(
-        {1: make_pkt(1, 0.65, 20.0, 0.90), 2: make_pkt(2, 0.10, 26.0, 0.98)},
+        {
+            1: make_pkt(1, 0.10, 26.0, 0.98),
+            2: make_pkt(2, 0.10, 26.0, 0.98),
+            3: make_pkt(3, 0.10, 26.0, 0.98),
+            4: make_pkt(4, 0.65, 20.0, 0.90),
+        },
         thresholds,
         timestamp_s=2.1,
     )
     assert d1.room_occupied
-    assert d1.active_zone_rx_id == 1
-    assert d1.comm_mean_snr_db == 23.0
-    assert d1.comm_mean_prr == 0.94
+    assert d1.active_zone_rx_id == 4
+    assert d1.rx_online_count == 4
+    assert d1.comm_mean_snr_db == 24.5
+    assert abs(d1.comm_mean_prr - 0.96) < 1e-6
 
     # Brief pause at t=4.0s stays occupied due to empty_hold_seconds=5.0
     d2 = engine.update(

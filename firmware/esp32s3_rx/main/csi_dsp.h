@@ -14,6 +14,7 @@ typedef struct {
     float prr;
     uint32_t sensing_pkts;
     uint32_t comm_pkts;
+    uint8_t last_mac[6];
 } isac_telemetry_t;
 
 void csi_dsp_init(void);
@@ -27,7 +28,8 @@ void csi_dsp_process_sensing_frame(
     bool first_word_invalid,
     uint8_t ant_state,
     int8_t rssi,
-    int8_t noise_floor
+    int8_t noise_floor,
+    const uint8_t src_mac[6]
 );
 
 /**
@@ -51,6 +53,6 @@ void csi_dsp_finish_comm_slot(uint32_t slot_ms);
 uint8_t csi_dsp_get_best_comm_state(void);
 
 /**
- * @brief Thread-safe copy of latest Sensing + Communication metrics for RS485 reply.
+ * @brief Thread-safe copy of latest Sensing + Communication metrics for RS485 reply / monitor log.
  */
 void csi_dsp_get_snapshot(isac_telemetry_t *out);

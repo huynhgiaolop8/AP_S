@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ISAC · Giám sát Wi-Fi</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script src="/dashboard.js" type="module"></script>
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="mark" data-icon="pulse"></span> ISAC <span>Monitor</span></div>
+    <nav aria-label="Chế độ">
+      <h2>Thử nghiệm</h2>
+      <a href="#mcu" data-page="mcu"><i data-icon="chip"></i>Giám sát MCU</a>
+      <a href="#single" data-page="single"><i data-icon="person"></i>Phát hiện người</a>
+      <a href="#system" data-page="system"><i data-icon="grid"></i>Toàn hệ thống</a>
+      <h2>Hoạt động</h2>
+      <a href="#operation" data-page="operation"><i data-icon="activity"></i>Trạng thái Rx</a>
+    </nav>
+    <div class="server"><span id="server" class="indicator">Đang kết nối</span><code id="host"></code></div>
+  </aside>
+  <main>
+    <header>
+      <h1 id="heading">Giám sát MCU</h1>
+      <span id="transport"></span>
+      <span id="updated"></span>
+      <button id="connect"><i data-icon="cable"></i>Kết nối</button>
+    </header>
+    <div class="content">
+      <div role="alert" id="error" hidden></div>
+      <section id="selection">
+        <div id="slots" class="four"></div>
+        <div id="receiver-note" class="notice" hidden></div>
+      </section>
+      <section id="mcu">
+        <form class="panel controls" id="source">
+          <label class="wide">Router Wi-Fi 2,4 GHz<select id="router"></select></label>
+          <button id="scan" type="button"><i data-icon="refresh"></i>Quét</button>
+          <label>BSSID<input id="mac" maxlength="17" placeholder="00:00:00:00:00:00" spellcheck="false" required></label>
+          <label>Kênh<select id="channel"></select></label>
+          <button id="watch" class="primary" type="submit"><i data-icon="play"></i><span>Bắt đầu thu</span></button>
+          <button id="stop" type="button" hidden><i data-icon="stop"></i>Dừng</button>
+        </form>
+        <div id="target"></div>
+        <div class="pair">
+          <article class="panel plot">
+            <div class="line"><h2>Cường độ tín hiệu</h2><span class="legend teal">RSSI</span></div>
+            <div class="reading"><b id="rssi">—</b> dBm <small>30 giây gần nhất</small></div>
+            <div class="graph"><canvas id="rf-chart" aria-label="RSSI theo giây"></canvas></div>
+            <div class="metrics" id="rf-metrics"></div>
+          </article>
+          <article class="panel plot">
+            <div class="line"><h2>Biên độ CSI</h2><span class="legend purple">|H| theo bin LLTF</span></div>
+            <div class="reading"><b id="samples">—</b> mẫu <small id="last-csi"></small></div>
+            <div class="graph"><canvas id="csi-chart" aria-label="Biên độ theo bin LLTF"></canvas></div>
+            <div class="metrics" id="csi-metrics"></div>
+          </article>
+        </div>
+        <div class="panel counters" id="frames"></div>
+      </section>
+      <section id="single" hidden>
+        <div class="pair analysis">
+          <article class="panel plot">
+            <div class="line"><h2 id="single-name"></h2><span class="tag">Thử nghiệm</span></div>
+            <h3 id="single-result"></h3>
+            <p id="guidance"></p>
+            <progress id="progress" value="0" max="30"></progress>
+            <div class="actions">
+              <button id="calibrate" class="primary">Đo nền phòng trống</button>
+              <button id="reset">Đặt lại</button>
+            </div>
+            <form id="settings" class="actions">
+              <label>Ngưỡng chuyển động<input id="threshold" type="number" min="0.01" max="2" step="0.01" required></label>
+              <button type="submit" id="save">Áp dụng</button>
+            </form>
+            <p id="threshold-note"></p>
+          </article>
+          <article class="panel plot">
+            <div class="line"><h2>Điểm chuyển động</h2><span class="legend teal">30 giây</span></div>
+            <div class="reading"><b id="score">—</b><small id="limit"></small></div>
+            <div class="graph"><canvas id="score-chart" aria-label="Điểm so với ngưỡng"></canvas></div>
+          </article>
+        </div>
+      </section>
+      <section id="combined" hidden>
+        <article class="panel headline">
+          <div><h2 id="decision-title"></h2><h3 id="decision"></h3><p id="reason"></p></div>
+          <div class="aside-actions">
+            <span id="valid"></span>
+            <button id="calibrate-all" class="primary">Đo nền các Rx đang thu</button>
+          </div>
+        </article>
+        <div id="combined-rows" class="pair"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="connections" aria-labelledby="dialog-heading">
+    <div class="line"><h2 id="dialog-heading">Kết nối ESP32</h2><button id="close" aria-label="Đóng"><i data-icon="close"></i></button></div>
+    <p id="ports-help"></p>
+    <div id="links"></div>
+    <div id="link-error" role="alert" hidden></div>
+  </dialog>
+</body>
+</html>

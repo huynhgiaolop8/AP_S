@@ -1,0 +1,4475 @@
+Command: E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe E:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM18 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 E:\AP_S\firmware\esp32s3_rx\build\esp32s3_isac_rx.elf E:\AP_S\firmware\esp32s3_rx\build\bootloader\bootloader.elf -m 'E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'E:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM18' --force-color
+ESP-ROM:esp32s3-20210327
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (24) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (28) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (30) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),bESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (25) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (29) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (31) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (25) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (29) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (31) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SWESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (25) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (29) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (31) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (25) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (29) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (31) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_�ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (25) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (25) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (29) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (31) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403cd1c1
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1540
+load:0x403c8700,len:0xf24
+load:0x403cb700,len:0x318c
+entry 0x403c8920
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  7 2026 01:20:45[0m
+[0;32mI (29) bootloader_flash: XM25QHxxC startup flow[0m
+[1;31mE (32) bootloader_flash: XMC flash startup fail[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m

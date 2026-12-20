@@ -2,10 +2,11 @@
 # Note: Delete existing 'sdkconfig' and 'build/' before rebuilding after edits.
 CONFIG_IDF_TARGET="esp32s3"
 
-# Flash: 16 MB Quad SPI (N16)
+# Flash: 16 MB in DIO / 40 MHz for broad compatibility (avoids XMC flash startup fail)
 CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
-CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
-CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+CONFIG_ESPTOOLPY_FLASHMODE_DIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_40M=y
+CONFIG_BOOTLOADER_FLASH_XMC_SUPPORT=y
 
 # PSRAM: 8 MB Octal SPI (R8) -> Reserves GPIO 33-37 internally
 CONFIG_SPIRAM=y

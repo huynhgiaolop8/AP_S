@@ -1,0 +1,801 @@
+Command: E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe E:\esp\v6.1.1\esp-idf\tools/idf_monitor.py -p COM18 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 E:\AP_S\firmware\esp32s3_rx\build\esp32s3_isac_rx.elf E:\AP_S\firmware\esp32s3_rx\build\bootloader\bootloader.elf -m 'E:\Espressif\tools\python\v6.1.1\venv\Scripts\python.exe' 'E:\esp\v6.1.1\esp-idf\tools\idf.py' '-p' 'COM18' --force-color
+ESP-ROM:esp32s3-20210327
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (29) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (33) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMCESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x10 (RTCWDT_RTC_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (29) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (33) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x13a8
+load:0x403c8700,len:0xd8c
+load:0x403cb700,len:0x2e04
+entry 0x403c88f8
+[0;32mI (31) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (31) boot: compile time Dec 16 2026 23:14:55[0m
+[1;31mE (31) bootloader_flash: XMC chip detected (00207018) while support disabled.[0m
+[1;31mE (35) boot.esp32s3: failed when running XMC startup flow, reboot![0m
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ccfb5

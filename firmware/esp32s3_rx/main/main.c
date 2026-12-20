@@ -1,13 +1,12 @@
 /**
  * @file main.c
- * @brief ESP32-S3-WROOM-1U-N16R8 Dual-Mode ISAC Receive-Only Firmware.
+ * @brief ESP32-S3-WROOM-1U-N16R8 Dual-Mode ISAC Receive-Only Firmware (Supports 4 Rx Nodes).
  *
  * Strictly Receive-Only:
  * - Uses esp_wifi_set_promiscuous(true) + esp_wifi_set_csi(true) without esp_wifi_connect().
  * - Alternates rapidly ("Luan phien cuc nhanh") between Sensing Slot and Communication Slot.
- * - Supports both initial stock single-antenna testing (RECONFIG_ANTENNA_INSTALLED = 0)
- *   and full reconfigurable array beam sweeping + adaptive Comm state lock (= 1).
- * - Replies only when polled by the Laptop RS485 Master over Cat6.
+ * - Supports both initial single-antenna bench test (MONITOR_DEBUG_LOG = 1, RECONFIG_ANTENNA_INSTALLED = 0)
+ *   and 4-node Cat6 RS485 deployment with reconfigurable array sweeping (= 1).
  */
 
 #include <string.h>
@@ -38,6 +37,7 @@ typedef struct {
     int8_t rssi;
     int8_t noise_floor;
     bool first_word_invalid;
+    uint8_t src_mac[6];
     uint16_t len;
     int8_t buf[CSI_MAX_SUBCARRIERS * 2];
 } csi_queue_item_t;
@@ -60,7 +60,7 @@ static void antenna_gpio_init(void)
     };
     ESP_ERROR_CHECK(gpio_config(&io_conf));
 #else
-    ESP_LOGI(TAG, "Stock U.FL single-antenna mode active (GPIO sweep disabled)");
+    ESP_LOGI(TAG, "Built-in/single antenna mode active (GPIO sweep disabled)");
 #endif
 }
 
@@ -94,6 +94,7 @@ static void wifi_csi_rx_cb(void *ctx, wifi_csi_info_t *info)
     item.rssi = info->rx_ctrl.rssi;
     item.noise_floor = info->rx_ctrl.noise_floor;
     item.first_word_invalid = info->first_word_invalid;
+    memcpy(item.src_mac, info->mac, 6);
 
     uint16_t copy_len = info->len;
     if (copy_len > sizeof(item.buf)) {
@@ -173,7 +174,8 @@ static void csi_worker_task(void *arg)
                     item.first_word_invalid,
                     item.ant_state,
                     item.rssi,
-                    item.noise_floor
+                    item.noise_floor,
+                    item.src_mac
                 );
             } else {
                 csi_dsp_process_comm_frame(item.rssi, item.noise_floor);
@@ -204,6 +206,25 @@ static void isac_time_multiplex_task(void *arg)
         antenna_set_state(csi_dsp_get_best_comm_state());
         vTaskDelay(pdMS_TO_TICKS(COMM_SLOT_MS));
         csi_dsp_finish_comm_slot(COMM_SLOT_MS);
+
+#if MONITOR_DEBUG_LOG
+        isac_telemetry_t snap;
+        csi_dsp_get_snapshot(&snap);
+        ESP_LOGI(
+            TAG,
+            "[Rx%d] OCC=%d score=%.3f | pkt_s=%lu pkt_c=%lu | RSSI=%d SNR=%.1fdB PRR=%.0f%% | MAC=%02x:%02x:%02x:%02x:%02x:%02x",
+            snap.rx_id,
+            snap.occupied ? 1 : 0,
+            snap.motion_score,
+            (unsigned long)snap.sensing_pkts,
+            (unsigned long)snap.comm_pkts,
+            snap.avg_rssi,
+            snap.avg_snr_db,
+            snap.prr * 100.0f,
+            snap.last_mac[0], snap.last_mac[1], snap.last_mac[2],
+            snap.last_mac[3], snap.last_mac[4], snap.last_mac[5]
+        );
+#endif
     }
 }
 
@@ -217,7 +238,7 @@ static void rs485_slave_task(void *arg)
 
 void app_main(void)
 {
-    ESP_LOGI(TAG, "Starting Dual-Mode ISAC Rx Node %d (ESP32-S3-N16R8, Cat6 RS485)", RX_NODE_ID);
+    ESP_LOGI(TAG, "Starting Dual-Mode ISAC Rx Node %d (ESP32-S3-N16R8, 4-Rx Cat6 RS485)", RX_NODE_ID);
 
     s_csi_queue = xQueueCreate(32, sizeof(csi_queue_item_t));
     configASSERT(s_csi_queue != NULL);

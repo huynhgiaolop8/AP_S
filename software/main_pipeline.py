@@ -77,7 +77,7 @@ def run_pipeline(config_path: Path, simulate: bool = False, max_cycles: int = 0)
                     else "None"
                 )
                 print(
-                    f"[Cycle {cycle:04d}] Online={decision.rx_online_count}/3 | "
+                    f"[Cycle {cycle:04d}] Online={decision.rx_online_count}/{len(rx_ids)} | "
                     f"SENSING: occupied={decision.room_occupied} score={decision.max_motion_score:.3f} "
                     f"zone={zone_label} beam={decision.best_beam_state} | "
                     f"COMM: snr={decision.comm_mean_snr_db:.1f}dB prr={decision.comm_mean_prr:.2%}"
